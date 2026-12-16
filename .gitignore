@@ -1,0 +1,14 @@
+# Bí mật và cấu hình máy
+.env
+.env.*
+!.env.example
+.claude/settings.local.json
+
+# Kế hoạch BMAD tạm của từng chức năng (kết luận ghi lên issue GitHub)
+/bmad/
+
+# Hệ điều hành / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
