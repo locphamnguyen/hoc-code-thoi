@@ -41,10 +41,10 @@ AI viết nháp, **người quyết**.
 
 ## Dùng trong 5 phút
 
-**1. Lấy bộ khung** (kho private, cần được mời vào `ThienPhucCompany`):
+**1. Lấy bộ khung** (kho công khai):
 
 ```bash
-git clone https://github.com/ThienPhucCompany/hoc-code-thoi.git
+git clone https://github.com/locphamnguyen/hoc-code-thoi.git
 ```
 
 **2. Chép vào dự án của bạn** (Git Bash; thay đường dẫn cho đúng máy bạn):
